@@ -8,4 +8,18 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="images\all.png" />
+    <None Remove="images\bike.png" />
+    <None Remove="images\electricbike.png" />
+    <None Remove="images\motorbike.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="images\all.png" />
+    <Resource Include="images\bike.png" />
+    <Resource Include="images\electricbike.png" />
+    <Resource Include="images\motorbike.png" />
+  </ItemGroup>
+
 </Project>
